@@ -7,7 +7,7 @@ CERT / Red Team 성격의 보안 실무 경험을 탐지 로직과 제품 구조
 
 *I design and build kernel-level detection for stealthy Linux threats, from eBPF sensors to hypervisor-side verification.*
 
-| Focus | |
+| 분야 | 내용 |
 |---|---|
 | **Detection Engineering** | 행위 기반 탐지 규칙, 상관 분석, 회피 대응, MITRE ATT&CK 매핑 |
 | **Linux Internals** | eBPF CO-RE, fentry / tracepoint / kprobe, raw 소켓과 BPF 필터 |
@@ -85,7 +85,7 @@ flowchart LR
 
 ## Technical Skills
 
-| | |
+| 분야 | 기술 |
 |---|---|
 | **Languages** | C/C++, Go, Java, Python, C#, SQL |
 | **Kernel & Virtualization** | eBPF, KVM, QEMU |

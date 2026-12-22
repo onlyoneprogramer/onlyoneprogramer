@@ -83,14 +83,6 @@ flowchart LR
 
 ---
 
-## Technical Skills
-
-| 분야 | 기술 |
-|---|---|
-| **Languages** | C/C++, Go, Java, Python, C#, SQL |
-| **Kernel & Virtualization** | eBPF, KVM, QEMU |
-| **Backend** | Spring Boot, Spring Security, JPA, MySQL, PostgreSQL |
-
 ## Other Work
 
 - [daejin-academy](https://github.com/onlyoneprogramer/daejin-academy): 학원 홈페이지와 LMS. Spring Security 기반 역할별 접근 제어 (소스 공개)
